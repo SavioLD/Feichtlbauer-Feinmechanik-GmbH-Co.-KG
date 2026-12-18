@@ -204,11 +204,64 @@ In `bilder/website/` liegen weitere eigene Fotos der Website (Maschinen,
 Drehteile, Messraum, Gebäude, Materiallager). Stockfotos (Fotolia) und
 Mitarbeiter-Porträts sind bewusst nicht übernommen.
 
+## Creatives (Meta Ads) + Facebook-Seite
+
+Alles in `creatives/`, gerendert mit **einem** Befehl:
+
+```bash
+node creatives/build.mjs           # alle Creatives + Facebook-Bilder
+node creatives/build.mjs --check   # zusätzlich Safe-Zone-Vorschau in creatives/.check/
+```
+
+**Stil:** Design von **Fachkräfte Kompass** (Nachtblau `#0F1B2D`, Blau
+`#2B59C3`, Hellblau `#7FA2F0`, Plus Jakarta Sans, Bahn-Kreise, Foto mit
+versetzter Kontur, schwebende Karten, Eyebrow-Pill, Haken-Fakten) –
+**Inhalt von Feichtlbauer**: Original-Logo (unverändert, auf weißer Plakette)
+und ausschließlich Fotos von feichtlbauer.de (`bilder/website/`). Kein
+Kompass-Logo. Die Schrift liegt als woff2 in `creatives/fonts/` (SIL OFL),
+damit offline identisch gerendert wird.
+
+**Benefits im Vordergrund** – je Stelle drei Motive × zwei Formate:
+
+| Motiv | Ansatz | Headline (CNC-Dreher / Logistik & Versand) |
+|-------|--------|---------------------------------------------|
+| `benefits` | Benefit voran + Benefit-Raster (Urlaubs- & Weihnachtsgeld, Familienbetrieb seit 1972, helle Arbeitsplätze, Team & Events) | „30 Tage Urlaub. Gleitzeit statt Wechselschicht.“ / „30 Tage Urlaub. Und Gleitzeit obendrauf.“ |
+| `stelle` | Berufsbild direkt, Benefits in Karte + Fakten | „CNC-Dreher (m/w/d) ohne Wechselschicht.“ / „Logistik & Versand (m/w/d) mit Gleitzeit & 30 Tagen Urlaub.“ |
+| `check` | Problem → Lösung, Benefit-Liste, Zielgruppe im Eyebrow als Filter | „Wechselschicht satt? Hier gibt's nur eine Schicht.“ / „Nur Büro? Nur Lager? Bei uns beides – mit Gleitzeit.“ |
+
+Formate: `4x5` (1080 × 1350) und `9x16` (1080 × 1920; oben 250 px / unten
+330 px für Stories/Reels frei). Dateinamen: `<stelle>-<motiv>-<format>.png`.
+
+| Motiv | Foto CNC-Dreher | Foto Logistik & Versand |
+|-------|-----------------|-------------------------|
+| `benefits` | helle Fertigung mit Fenster (`PXL_20231209_125445213.jpg`) | Firmengebäude im Chiemgau (`DJI_0525…jpg`) |
+| `stelle` | Messing-Drehteil (`drehen.jpg`) | Bauteile (`Baugruppe.jpg`) |
+| `check` | Mitarbeiter im Feichtlbauer-Shirt (`DSC02206…jpg`) | Materiallager (`Drehen-2.jpg`) |
+
+Das Skript prüft jede Datei automatisch (kein Text-Überlauf, Abstand zum
+CTA, keine Karte ragt aus dem Bild, Schrift und Logo geladen) und bricht
+sonst ab.
+
+**Facebook-Seite** (gleicher Auftritt, gleiche Farben und Schrift):
+
+| Datei | Format | Hinweis |
+|-------|--------|---------|
+| `facebook-profilbild.png` | 1080 × 1080 | Logo mittig im weißen Kreis (Ø 820) – nichts Wichtiges im Eckbereich |
+| `facebook-titelbild.png` | 1640 × 856 | Logo + Claim in der Sicherheitszone 1092 × 616, unten rechts frei |
+
+**Werbetexte:** `creatives/werbetexte.md` – je Stelle genau drei Varianten
+(Benefit voran / Berufsbild direkt / Problem → Lösung), jeweils Primärtext,
+Überschrift (≤ 40 Zeichen), Beschreibung (≤ 30 Zeichen); mit jedem Creative
+der Stelle kombinierbar.
+
 ## Noch zu prüfen
 
-- **Logo-Auflösung:** Die Website hat das Logo nur bis 484 px Breite. Für
-  Creatives und Facebook-Profilbild wird eine hochaufgelöste Datei (SVG,
-  PDF oder PNG ab ca. 2000 px) gebraucht.
+- **Logo-Auflösung:** Die Website hat das Logo nur bis 484 px Breite. In den
+  Creatives wird es verkleinert (scharf), im Facebook-Profilbild auf 640 px
+  hochskaliert und dadurch leicht weich. Mit einer hochaufgelösten Datei
+  (SVG, PDF oder PNG ab ca. 2000 px) unter `bilder/feichtlbauer-logo.png`
+  und `node creatives/build.mjs` ist das in einer Minute behoben
+  (`LOGO_RATIO` in `build.mjs` ggf. anpassen).
 - **„Vollzeit“** ist angenommen (Tags, Hero, Structured Data) – bitte bestätigen.
 - Kontakt-Adresse für Bewerbungsfragen: `hfeichtlbauer@feichtlbauer.de`
   (so auf feichtlbauer.de/karriere angegeben), im Footer `info@feichtlbauer.de`.
