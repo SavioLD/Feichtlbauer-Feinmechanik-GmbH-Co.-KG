@@ -94,20 +94,20 @@ const STELLEN = {
   ],
   'logistik-versand': [
     { key: 'benefits', theme: 'nacht',
-      foto: 'bilder/website/DJI_0525-scaled-e1703613335193.jpg', pos: '50% 50%',
+      foto: 'bilder/website/Header-Karriere-neu-4-1-ausschnitt.jpg', pos: '40% 50%',
       eyebrow: 'Logistik &amp; Versand (m/w/d) · Grassau',
-      head: '30 Tage Urlaub.<br><span class="hl">Und Gleitzeit obendrauf.</span>',
-      punkte: ['Urlaubs- &amp; Weihnachtsgeld', 'Familienbetrieb seit 1972', 'Helle, moderne Arbeitsplätze'] },
+      head: 'Feierabend am Chiemsee.<br><span class="hl">Mit Gleitzeit &amp; nur&nbsp;einer&nbsp;Schicht.</span>',
+      punkte: ['30 Tage Urlaub', 'Urlaubs- &amp; Weihnachtsgeld', 'Familienbetrieb seit 1972'] },
     { key: 'stelle', theme: 'blau',
-      foto: 'bilder/website/Baugruppe.jpg', pos: '58% 55%',
-      eyebrow: 'Kaufmännischer Mitarbeiter (m/w/d)',
-      head: 'Logistik &amp; Versand<br><span class="hl">mit Gleitzeit.</span>',
-      punkte: ['30 Tage Urlaub', 'Urlaubs- &amp; Weihnachtsgeld', 'Einschichtbetrieb'] },
+      foto: 'bilder/website/Flugzeug-Technik-e1703579354715.jpg', pos: '60% 50%',
+      eyebrow: 'Kaufm. Mitarbeiter Logistik &amp; Versand (m/w/d)',
+      head: 'Logistik, die abhebt.<br><span class="hl">Versand für Luft- &amp; Raumfahrt.</span>',
+      punkte: ['Gleitzeit statt Schichtplan', '30 Tage Urlaub', 'Urlaubs- &amp; Weihnachtsgeld'] },
     { key: 'check', theme: 'nacht',
-      foto: 'bilder/website/Drehen-2.jpg', pos: '50% 50%',
+      foto: 'bilder/website/PXL_20231209_125445213-ausschnitt.jpg', pos: '70% 55%',
       eyebrow: 'Logistik &amp; Versand (m/w/d) · Grassau',
-      head: 'Nur Büro? Nur Lager?<br><span class="hl">Bei uns beides.</span>',
-      punkte: ['30 Tage Urlaub + Gleitzeit', 'Urlaubs- &amp; Weihnachtsgeld', 'Familienbetrieb seit 1972'] }
+      head: 'Raus aus dem Logistikzentrum.<br><span class="hl">Rein in den Familienbetrieb.</span>',
+      punkte: ['Gleitzeit im Einschichtbetrieb', '30 Tage Urlaub', 'Kurze Wege, familiäres Team'] }
   ]
 };
 const CTA = 'In 60 Sek. bewerben', NOTIZ = 'Ohne Lebenslauf';

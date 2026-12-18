@@ -79,32 +79,35 @@ Beschreibung: CNC-Dreher (m/w/d) · Grassau
 ## Kaufmännischer Mitarbeiter Logistik & Versand (m/w/d)
 
 **Link:** `https://saviold.github.io/Feichtlbauer-Feinmechanik-GmbH-Co.-KG/?stelle=logistik-versand`
-**Creatives:** `logistik-versand-benefits|stelle|check-4x5|9x16.png`
+**Creatives:** `logistik-versand-benefits|stelle|check-9x16|4x5|1x1|quer.png`
+(„Feierabend am Chiemsee“ · „Logistik, die abhebt“ · „Raus aus dem Logistikzentrum“)
 
 ```
 VARIANTE 1
 Primärtext:
-30 Tage Urlaub, Gleitzeit, Urlaubs- und Weihnachtsgeld – und ein Job, in dem kein Tag wie der andere ist. ☀️
+Feierabend am Chiemsee – statt Spätschicht im Logistikzentrum. 🌅
 
-Bei Feichtlbauer Feinmechanik in Grassau suchen wir einen Kaufmännischen Mitarbeiter Logistik & Versand (m/w/d). Du koordinierst Warenein- und -ausgang, organisierst nationale und internationale Lieferungen und hältst das Fertigteilelager im Griff – Organisation trifft Praxis.
+Bei Feichtlbauer Feinmechanik in Grassau arbeitest du im Einschichtbetrieb mit Gleitzeit. Dazu kommen 30 Tage Urlaub, Urlaubs- und Weihnachtsgeld und ein Familienbetrieb, in dem man sich kennt.
+
+Wir suchen einen Kaufmännischen Mitarbeiter Logistik & Versand (m/w/d): Du koordinierst Warenein- und -ausgang, organisierst nationale und internationale Lieferungen und behältst das Fertigteilelager im Griff.
 
 ✅ Kaufmännische oder logistische Ausbildung (z. B. Industriekaufmann/-frau, Fachkraft für Lagerlogistik)
 ✅ Sicher in MS Office, Englisch-Grundkenntnisse
 ✅ Führerschein Klasse B
 
 👉 In 60 Sekunden bewerben – ohne Lebenslauf, ohne Anschreiben.
-Überschrift: Logistik & Versand: 30 Tage Urlaub
-Beschreibung: Gleitzeit · Einschichtbetrieb
+Überschrift: Logistik & Versand mit Gleitzeit
+Beschreibung: 30 Tage Urlaub · Grassau
 
 VARIANTE 2
 Primärtext:
-Industriekaufmann/-frau oder Fachkraft für Lagerlogistik – und Lust auf mehr als nur Schreibtisch? 📦
+Logistik, die abhebt. ✈️
 
-Feichtlbauer Feinmechanik fertigt seit 1972 Präzisionsteile für Kunden im In- und Ausland. Für unser Team in Grassau suchen wir einen Kaufmännischen Mitarbeiter Logistik & Versand (m/w/d):
+Bei Feichtlbauer Feinmechanik verlassen Präzisionsteile für Luft- und Raumfahrt, Medizin- und Halbleitertechnik das Haus – und du sorgst dafür, dass sie pünktlich und sicher beim Kunden ankommen. Wir suchen einen Kaufmännischen Mitarbeiter Logistik & Versand (m/w/d):
 
 ▸ Warenein- und -ausgang koordinieren
 ▸ Lieferungen national und international organisieren, Versandunterlagen erstellen
-▸ Oberflächenlieferanten beauftragen und Termine im Blick behalten
+▸ Oberflächenlieferanten beauftragen und Termine überwachen
 ▸ Fertigteilelager verwalten – je nach Interesse auch das Materiallager
 
 Ehrlich vorab: Ohne abgeschlossene kaufmännische oder logistische Ausbildung, sicheren Umgang mit MS Office und Führerschein Klasse B passt die Stelle leider nicht.
@@ -115,20 +118,20 @@ Wenn doch, wartet auf dich:
 🤝 Familienbetrieb mit kurzen Wegen und echter Perspektive
 
 👉 5 kurze Fragen, kein Lebenslauf – fertig in 60 Sekunden.
-Überschrift: Logistik & Versand (m/w/d) gesucht
+Überschrift: Versand für Luft- & Raumfahrt
 Beschreibung: 5 Fragen · kein Lebenslauf
 
 VARIANTE 3
 Primärtext:
-Den ganzen Tag nur am Schreibtisch – oder nur im Lager? 🤔
+Scanner, Schichtplan, Stückzahl – und am Ende kennt keiner deinen Namen? 😮‍💨
 
-Bei uns bekommst du beides. Als Kaufmännischer Mitarbeiter Logistik & Versand (m/w/d) bei Feichtlbauer Feinmechanik organisierst du Lieferungen und Versandunterlagen am Rechner – und packst bei Verpackung, Lager und Kleinteilemontage auch mal mit an.
+Dann raus aus dem Logistikzentrum und rein in den Familienbetrieb. Bei Feichtlbauer Feinmechanik in Grassau organisierst du als Kaufmännischer Mitarbeiter Logistik & Versand (m/w/d) den ganzen Weg der Teile – vom Wareneingang über Oberflächenlieferanten und Lager bis zum fertigen Versand.
 
-Und weil Organisation besser läuft, wenn der Rest stimmt: 30 Tage Urlaub, Gleitzeit im Einschichtbetrieb, Urlaubs- und Weihnachtsgeld, ein familiäres Team mit regelmäßigen Teamevents – und das alles im Chiemgau, wo andere Urlaub machen. 🏔️
+Das Drumherum stimmt auch: Gleitzeit im Einschichtbetrieb, 30 Tage Urlaub, Urlaubs- und Weihnachtsgeld, helle, moderne Arbeitsplätze und ein Team mit regelmäßigen Teamevents – mitten im Chiemgau. 🏔️
 
 Mitbringen solltest du eine kaufmännische oder logistische Ausbildung, sicheren Umgang mit MS Office, Englisch-Grundkenntnisse und den Führerschein Klasse B.
 
 👉 Jetzt in 60 Sekunden bewerben – ganz ohne Lebenslauf.
-Überschrift: Büro + Lager + Gleitzeit
+Überschrift: Raus aus dem Logistikzentrum
 Beschreibung: Logistik & Versand · Grassau
 ```

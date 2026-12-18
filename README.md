@@ -227,9 +227,9 @@ kein Fließtext. Die Schrift liegt als woff2 in `creatives/fonts/` (SIL OFL).
 
 | Motiv | Ansatz | CNC-Dreher | Logistik & Versand |
 |-------|--------|------------|--------------------|
-| `benefits` | Benefit voran | „30 Tage Urlaub. Gleitzeit statt Wechselschicht.“ | „30 Tage Urlaub. Und Gleitzeit obendrauf.“ |
-| `stelle` | Berufsbild direkt | „CNC-Dreher (m/w/d) ohne Wechselschicht.“ | „Logistik & Versand mit Gleitzeit.“ |
-| `check` | Problem → Lösung | „Wechselschicht satt? Hier gibt's nur eine Schicht.“ | „Nur Büro? Nur Lager? Bei uns beides.“ |
+| `benefits` | Benefit voran | „30 Tage Urlaub. Gleitzeit statt Wechselschicht.“ | „Feierabend am Chiemsee. Mit Gleitzeit & nur einer Schicht.“ |
+| `stelle` | Berufsbild direkt | „CNC-Dreher (m/w/d) ohne Wechselschicht.“ | „Logistik, die abhebt. Versand für Luft- & Raumfahrt.“ |
+| `check` | Problem → Lösung | „Wechselschicht satt? Hier gibt's nur eine Schicht.“ | „Raus aus dem Logistikzentrum. Rein in den Familienbetrieb.“ |
 
 Darunter jeweils drei Benefits als Haken-Liste (30 Tage Urlaub, Gleitzeit,
 Urlaubs- & Weihnachtsgeld, Familienbetrieb seit 1972, helle Arbeitsplätze,
@@ -246,9 +246,9 @@ Dateinamen: `<stelle>-<motiv>-<format>.png`, z. B. `cnc-dreher-benefits-quer.png
 
 | Motiv | Foto CNC-Dreher | Foto Logistik & Versand |
 |-------|-----------------|-------------------------|
-| `benefits` | helle Fertigung mit Fenster (Ausschnitt ohne Markenlogo) | Firmengebäude im Chiemgau (`DJI_0525…jpg`) |
-| `stelle` | Messing-Drehteil (`drehen.jpg`) | Bauteile (`Baugruppe.jpg`) |
-| `check` | gefrästes/gedrehtes Bauteil (`Teil.jpg`) | Materiallager (`Drehen-2.jpg`) |
+| `benefits` | helle Fertigung mit Fenster (Ausschnitt ohne Markenlogo) | Chiemsee-Steg – Header der Karriereseite von feichtlbauer.de, weißer Rand abgeschnitten (`Header-Karriere-neu-4-1-ausschnitt.jpg`) |
+| `stelle` | Messing-Drehteil (`drehen.jpg`) | Bauteile für die Luftfahrt (`Flugzeug-Technik…jpg`) |
+| `check` | gefrästes/gedrehtes Bauteil (`Teil.jpg`) | helle Fertigung mit Bergblick (Ausschnitt ohne Markenlogo) |
 
 Das Skript prüft jede Datei automatisch und bricht sonst ab: kein
 Text-Überlauf, nichts breiter als die Textspalte, kein Logo/Bild-Element,
