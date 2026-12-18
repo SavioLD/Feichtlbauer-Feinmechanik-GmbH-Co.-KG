@@ -78,49 +78,53 @@ const STELLEN = {
   'cnc-dreher': [
     { key: 'benefits', theme: 'nacht',
       foto: 'bilder/website/PXL_20231209_125445213-ausschnitt.jpg', pos: '55% 60%',
-      eyebrow: 'CNC-Dreher (m/w/d) · Grassau',
       head: '30 Tage Urlaub.<br><span class="hl">Gleitzeit statt Wechselschicht.</span>',
       punkte: ['Urlaubs- &amp; Weihnachtsgeld', 'Familienbetrieb seit 1972', 'Helle, moderne Arbeitsplätze'] },
     { key: 'stelle', theme: 'blau',
       foto: 'bilder/website/drehen.jpg', pos: '50% 45%',
-      eyebrow: 'Grassau im Chiemgau',
-      head: 'CNC-Dreher <span class="mwd">(m/w/d)</span><br><span class="hl">ohne Wechselschicht.</span>',
+      head: 'Selbst programmieren.<br><span class="hl">Und das ohne Wechselschicht.</span>',
       punkte: ['30 Tage Urlaub', 'Gleitzeit', 'Urlaubs- &amp; Weihnachtsgeld'] },
     { key: 'check', theme: 'nacht',
       foto: 'bilder/website/Teil.jpg', pos: '50% 50%',
-      eyebrow: 'CNC-Dreher (m/w/d) · Grassau',
       head: 'Wechselschicht satt?<br><span class="hl">Hier gibt’s nur eine Schicht.</span>',
       punkte: ['30 Tage Urlaub + Gleitzeit', 'Urlaubs- &amp; Weihnachtsgeld', 'Familienbetrieb seit 1972'] }
   ],
   'logistik-versand': [
     { key: 'benefits', theme: 'nacht',
       foto: 'bilder/website/Header-Karriere-neu-4-1-ausschnitt.jpg', pos: '40% 50%',
-      eyebrow: 'Logistik &amp; Versand (m/w/d) · Grassau',
       head: 'Feierabend am Chiemsee.<br><span class="hl">Mit Gleitzeit &amp; nur&nbsp;einer&nbsp;Schicht.</span>',
       punkte: ['30 Tage Urlaub', 'Urlaubs- &amp; Weihnachtsgeld', 'Familienbetrieb seit 1972'] },
     { key: 'stelle', theme: 'blau',
       foto: 'bilder/website/Flugzeug-Technik-e1703579354715.jpg', pos: '60% 50%',
-      eyebrow: 'Kaufm. Mitarbeiter Logistik &amp; Versand (m/w/d)',
       head: 'Logistik, die abhebt.<br><span class="hl">Versand für Luft- &amp; Raumfahrt.</span>',
       punkte: ['Gleitzeit statt Schichtplan', '30 Tage Urlaub', 'Urlaubs- &amp; Weihnachtsgeld'] },
     { key: 'check', theme: 'nacht',
       foto: 'bilder/website/PXL_20231209_125445213-ausschnitt.jpg', pos: '70% 55%',
-      eyebrow: 'Logistik &amp; Versand (m/w/d) · Grassau',
       head: 'Raus aus dem Logistikzentrum.<br><span class="hl">Rein in den Familienbetrieb.</span>',
       punkte: ['Gleitzeit im Einschichtbetrieb', '30 Tage Urlaub', 'Kurze Wege, familiäres Team'] }
   ]
 };
 const CTA = 'In 60 Sek. bewerben', NOTIZ = 'Ohne Lebenslauf';
 
+/* Stellen-Kasten: die Stelle steht groß und vollflächig direkt über der
+   Headline – das Erste, was man nach dem Foto liest. */
+const TITEL = {
+  'cnc-dreher':       'CNC-Dreher <span class="mwd2">(m/w/d)</span>',
+  'logistik-versand': 'Kaufmännischer Mitarbeiter Logistik &amp; Versand <span class="mwd2">(m/w/d)</span>'
+};
+const TITEL_LABEL = 'Wir suchen in Grassau';
+/* Kurzer Titel = größer gesetzt, damit er genauso viel Gewicht hat wie der lange */
+const TITEL_SKALA = { 'cnc-dreher': 1.3, 'logistik-versand': 1 };
+
 /* ---------- Formate ----------
    9:16: oben 250 px / unten 330 px überdecken Stories/Reels – dort nur
    Fläche und Bahn-Kreise, kein Text.
    quer / 1x1: zwei Spalten, Text links, Foto rechts. */
 const FORMATE = {
-  '9x16': { w:1080, h:1920, padTop:250, padBottom:330, padX:64, headPx:86, eyebrowPx:21, punktPx:33, ctaPx:33, gap:40, fotoMin:520 },
-  '4x5':  { w:1080, h:1350, padTop:64,  padBottom:64,  padX:64, headPx:82, eyebrowPx:20, punktPx:31, ctaPx:31, gap:34, fotoMin:400 },
-  '1x1':  { w:1080, h:1080, quer:true, textBreite:610, spaltenGap:40, padTop:60, padBottom:60, padX:56, headPx:56, eyebrowPx:16, punktPx:26, ctaPx:26, gap:28 },
-  'quer': { w:1920, h:1005, quer:true, textBreite:820, spaltenGap:72, padTop:72, padBottom:72, padX:84, headPx:78, eyebrowPx:20, punktPx:31, ctaPx:31, gap:34 }
+  '9x16': { w:1080, h:1920, padTop:250, padBottom:330, padX:64, headPx:76, eyebrowPx:20, titelPx:46, punktPx:31, ctaPx:32, gap:34, fotoMin:440 },
+  '4x5':  { w:1080, h:1350, padTop:64,  padBottom:64,  padX:64, headPx:76, eyebrowPx:20, titelPx:46, punktPx:31, ctaPx:31, gap:32, fotoMin:340 },
+  '1x1':  { w:1080, h:1080, quer:true, textBreite:610, spaltenGap:40, padTop:60, padBottom:60, padX:56, headPx:56, eyebrowPx:16, titelPx:33, punktPx:26, ctaPx:26, gap:28 },
+  'quer': { w:1920, h:1005, quer:true, textBreite:820, spaltenGap:72, padTop:72, padBottom:72, padX:84, headPx:78, eyebrowPx:20, titelPx:44, punktPx:31, ctaPx:31, gap:34 }
 };
 
 /* ---------- gemeinsame Bausteine ---------- */
@@ -128,7 +132,7 @@ const BAHNEN = `<svg class="bahnen" viewBox="0 0 800 800" aria-hidden="true"><g 
 <svg class="bahnen2" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="400" cy="400" r="270"/><circle cx="400" cy="400" r="375"/></g></svg>`;
 
 /* ---------- Template Creative ---------- */
-function creativeHtml(m, f){
+function creativeHtml(m, f, stelle){
   const blau = m.theme === 'blau';
   const T = blau
     ? { bg: FK.blau, hl: FK.nacht, eyebrowTxt: FK.weiss, eyebrowBg: 'rgba(15,27,45,.22)', eyebrowRand: 'rgba(255,255,255,.35)', punkt: FK.weiss,
@@ -136,7 +140,7 @@ function creativeHtml(m, f){
     : { bg: FK.nacht, hl: FK.hellblau, eyebrowTxt: FK.hellblauTxt, eyebrowBg: 'rgba(127,162,240,.12)', eyebrowRand: 'rgba(127,162,240,.3)', punkt: FK.hellblau,
         bahnen: 'rgba(127,162,240,.22)', bahnPunkt: FK.hellblau, ctaBg: FK.hellblau, ctaTxt: FK.nacht, icon: FK.hellblau, txt: FK.weiss, notiz: '#C9D3E3' };
   const FOTO = `<div class="foto"></div>`;
-  const TEXT = `<div class="text"><div class="eyebrow">${m.eyebrow}</div><h1>${m.head}</h1>`
+  const TEXT = `<div class="text"><div class="job"><small>${TITEL_LABEL}</small><strong>${TITEL[stelle]}</strong></div><h1>${m.head}</h1>`
     + `<ul class="punkte">${m.punkte.map(x => `<li>${HAKEN_KREIS}<span>${x}</span></li>`).join('')}</ul></div>`;
   const FUSS = `<div class="fuss"><div class="cta">${CTA}${svg('pfeil')}</div><div class="notiz">${HAKEN_KREIS}${NOTIZ}</div></div>`;
 
@@ -154,9 +158,14 @@ ${f.quer ? `.bahnen{width:${Math.round(f.h*1.9)}px;height:${Math.round(f.h*1.9)}
 .foto{flex:1 1 auto;min-height:0;border-radius:28px;border:1.5px solid ${blau ? 'rgba(255,255,255,.35)' : 'rgba(127,162,240,.35)'};
   background:url('${bild(m.foto)}') ${m.pos}/cover no-repeat;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
 .text{margin-top:${f.gap + 6}px;display:flex;flex-direction:column;align-items:flex-start}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:${f.eyebrowPx}px;letter-spacing:.1em;text-transform:uppercase;
-  color:${T.eyebrowTxt};background:${T.eyebrowBg};border:1.5px solid ${T.eyebrowRand};padding:10px 20px 10px 16px;border-radius:999px;margin-bottom:${Math.round(f.gap*.7)}px}
-.eyebrow::before{content:"";width:10px;height:10px;border-radius:50%;background:${T.punkt}}
+/* Stellen-Kasten: vollflächig, höchster Kontrast im Motiv */
+.job{display:flex;flex-direction:column;align-items:flex-start;gap:${Math.round(f.titelPx*.16)}px;background:${blau ? FK.weiss : FK.hellblau};color:${FK.nacht};
+  padding:${Math.round(f.titelPx*.42)}px ${Math.round(f.titelPx*.6)}px ${Math.round(f.titelPx*.48)}px;border-radius:18px;margin-bottom:${Math.round(f.gap*.85)}px;
+  box-shadow:0 22px 46px -22px rgba(0,0,0,.65);max-width:100%}
+.job small{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:${f.eyebrowPx}px;letter-spacing:.12em;text-transform:uppercase;color:${blau ? FK.blau : FK.nacht};opacity:${blau ? 1 : .78}}
+.job small::before{content:"";width:${Math.round(f.eyebrowPx*.5)}px;height:${Math.round(f.eyebrowPx*.5)}px;border-radius:50%;background:${FK.gruen};box-shadow:0 0 0 5px rgba(91,214,154,.28)}
+.job strong{font-weight:800;font-size:${Math.round(f.titelPx * (TITEL_SKALA[stelle] || 1))}px;line-height:1.08;letter-spacing:-.025em}
+.job .mwd2{font-weight:700;font-size:.72em;letter-spacing:-.01em;white-space:nowrap;opacity:.85}
 h1{font-weight:800;font-size:${f.headPx}px;line-height:1.02;letter-spacing:-.035em;color:${FK.weiss}}
 h1 .hl{color:${T.hl}}
 h1 .mwd{font-size:.5em;letter-spacing:-.01em;font-weight:700;vertical-align:.32em;white-space:nowrap;color:${blau ? FK.blauHell : FK.hellblauTxt}}
@@ -239,7 +248,7 @@ p{margin-top:20px;font-weight:600;font-size:25px;color:#D3DBE8}
 const JOBS = [];
 for (const [sk, motive] of Object.entries(STELLEN))
   for (const m of motive) for (const [fk, f] of Object.entries(FORMATE))
-    JOBS.push({ name: `${sk}-${m.key}-${fk}.png`, w: f.w, h: f.h, html: creativeHtml(m, f), fk, creative: true });
+    JOBS.push({ name: `${sk}-${m.key}-${fk}.png`, w: f.w, h: f.h, html: creativeHtml(m, f, sk), fk, creative: true });
 JOBS.push({ name: 'facebook-profilbild.png', w: 1080, h: 1080, html: profilHtml(), fb: 'profil' });
 JOBS.push({ name: 'facebook-titelbild.png',  w: 1640, h: 856,  html: titelHtml(),  fb: 'titel' });
 

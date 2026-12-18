@@ -228,10 +228,14 @@ kein Fließtext. Die Schrift liegt als woff2 in `creatives/fonts/` (SIL OFL).
 | Motiv | Ansatz | CNC-Dreher | Logistik & Versand |
 |-------|--------|------------|--------------------|
 | `benefits` | Benefit voran | „30 Tage Urlaub. Gleitzeit statt Wechselschicht.“ | „Feierabend am Chiemsee. Mit Gleitzeit & nur einer Schicht.“ |
-| `stelle` | Berufsbild direkt | „CNC-Dreher (m/w/d) ohne Wechselschicht.“ | „Logistik, die abhebt. Versand für Luft- & Raumfahrt.“ |
+| `stelle` | Berufsbild direkt | „Selbst programmieren. Und das ohne Wechselschicht.“ | „Logistik, die abhebt. Versand für Luft- & Raumfahrt.“ |
 | `check` | Problem → Lösung | „Wechselschicht satt? Hier gibt's nur eine Schicht.“ | „Raus aus dem Logistikzentrum. Rein in den Familienbetrieb.“ |
 
-Darunter jeweils drei Benefits als Haken-Liste (30 Tage Urlaub, Gleitzeit,
+**Die Stelle steht in jedem Motiv groß im Stellen-Kasten** direkt unter dem
+Foto: vollflächig in Hellblau (auf blauen Motiven in Weiß), Label „Wir suchen
+in Grassau“ und darunter fett „CNC-Dreher (m/w/d)“ bzw. „Kaufmännischer
+Mitarbeiter Logistik & Versand (m/w/d)“ (der kurze CNC-Titel 30 % größer).
+Darunter die Benefit-Headline und jeweils drei Benefits als Haken-Liste (30 Tage Urlaub, Gleitzeit,
 Urlaubs- & Weihnachtsgeld, Familienbetrieb seit 1972, helle Arbeitsplätze,
 Einschichtbetrieb – je nach Motiv) und der CTA „In 60 Sek. bewerben“.
 
