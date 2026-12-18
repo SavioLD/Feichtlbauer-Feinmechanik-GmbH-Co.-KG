@@ -130,7 +130,10 @@ const STELLEN = {
         match: ['Wir stellen ein', 'Logistik &amp; Versand · Grassau'],
         karte: { icon: 'geschenk', titel: 'Urlaubs- &amp; Weihnachtsgeld', text: 'zweimal im Jahr extra' },
         eyebrow: 'Familienbetrieb seit 1972 · Chiemgau',
-        head: 'Logistik &amp; Versand <span class="mwd">(m/w/d)</span><br><span class="hl">mit Gleitzeit &amp; 30 Tagen Urlaub.</span>',
+        head: 'Logistik &amp; Versand <span class="mwd">(m/w/d)</span><br><span class="hl">mit Gleitzeit &amp; 30&nbsp;Tagen Urlaub.</span>',
+        /* 1:1 (schmale Textspalte): (m/w/d) wandert in die Eyebrow, sonst steht es allein in einer Zeile */
+        headSchmal: 'Logistik &amp; Versand<br><span class="hl">mit Gleitzeit &amp; 30&nbsp;Tagen Urlaub.</span>',
+        eyebrowSchmal: 'Logistik &amp; Versand (m/w/d) · Chiemgau',
         sub: 'Wareneingang, Versand – national und international – und Lager: Organisation trifft Praxis.',
         fakten: ['Einschichtbetrieb', 'Helle, moderne Arbeitsplätze'],
         cta: 'In 60 Sek. bewerben', notiz: 'Ohne Lebenslauf' },
@@ -151,7 +154,11 @@ const STELLEN = {
    Fläche und Bahn-Kreise, kein Text. */
 const FORMATE = {
   '4x5':  { w:1080, h:1350, padTop:58,  padBottom:62,  padX:64, logoH:58, headPx:76, subPx:29, faktPx:25, ctaPx:30, listePx:27, gap:30, karteTitel:24, kachelPx:24 },
-  '9x16': { w:1080, h:1920, padTop:250, padBottom:330, padX:64, logoH:62, headPx:78, subPx:31, faktPx:26, ctaPx:32, listePx:29, gap:36, karteTitel:25, kachelPx:25 }
+  '9x16': { w:1080, h:1920, padTop:250, padBottom:330, padX:64, logoH:62, headPx:78, subPx:31, faktPx:26, ctaPx:32, listePx:29, gap:36, karteTitel:25, kachelPx:25 },
+  /* Querformat 1,91 : 1 (Meta-Feed, Link-Anzeigen): Text links, Foto rechts */
+  'quer': { w:1920, h:1005, quer:true, textBreite:830, spaltenGap:64, padTop:64, padBottom:64, padX:72, logoH:56, headPx:70, subPx:28, faktPx:24, ctaPx:29, listePx:26, gap:28, karteTitel:23, kachelPx:22 },
+  /* Post quadratisch 1 : 1: gleiches Zweispalten-Prinzip, Foto als Hochkant-Streifen */
+  '1x1':  { w:1080, h:1080, quer:true, textBreite:610, spaltenGap:38, padTop:54, padBottom:54, padX:54, logoH:46, headPx:60, subPx:24, faktPx:22, ctaPx:26, listePx:22, gap:26, karteTitel:19, kachelPx:19, schmal:true }
 };
 
 /* ---------- gemeinsame Bausteine ---------- */
@@ -189,7 +196,7 @@ body{font-family:'Plus Jakarta Sans',sans-serif;color:${FK.weiss};background:${T
 .foto-wrap{position:relative;margin-top:${f.gap}px;margin-right:22px;height:420px;flex:0 0 auto}
 .foto-wrap::before{content:"";position:absolute;inset:22px -22px -22px 22px;border-radius:28px;border:3px solid ${T.kontur};opacity:.5}
 .foto{position:absolute;inset:0;border-radius:28px;border:1px solid rgba(127,162,240,.35);overflow:hidden;
-  background:url('${bild(m.foto)}') ${m.pos}/cover no-repeat;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+  background:url('${bild(m.foto)}') ${(f.quer && m.posQuer) || m.pos}/cover no-repeat;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
 .match{position:absolute;z-index:3;right:-34px;top:28px;display:flex;gap:14px;align-items:center;background:${FK.nacht};color:${FK.weiss};
   border:1.5px solid rgba(127,162,240,.5);padding:15px 22px 15px 18px;border-radius:18px;font-weight:700;font-size:${Math.round(f.karteTitel*.92)}px;
   box-shadow:0 24px 50px -20px rgba(0,0,0,.7);line-height:1.25}
@@ -231,13 +238,30 @@ h1 .mwd{font-size:.52em;letter-spacing:-.01em;font-weight:700;vertical-align:.3e
   padding:26px 38px;border-radius:18px;box-shadow:0 18px 40px -16px ${blau ? 'rgba(0,0,0,.45)' : 'rgba(127,162,240,.55)'}}
 .cta svg{width:${f.ctaPx+2}px;height:${f.ctaPx+2}px;stroke-width:2.6}
 .notiz{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:${f.faktPx}px;color:${blau ? FK.weiss : '#C9D3E3'}}
+/* Quer & 1:1: zwei Spalten */
+.frame.quer{flex-direction:row;gap:${f.spaltenGap || 64}px;align-items:stretch}
+.spalte{flex:0 0 ${f.textBreite || 0}px;display:flex;flex-direction:column;min-width:0}
+.gruppe{margin:auto 0;display:flex;flex-direction:column}
+.quer .text{margin-top:${f.gap}px}
+.quer .fuss{margin-top:${f.gap + 18}px}
+.quer .foto-wrap{flex:1 1 auto;height:auto;margin:0 22px 22px 0;min-width:0}
+${f.quer ? `.bahnen{width:${Math.round(f.h*1.9)}px;height:${Math.round(f.h*1.9)}px;right:-${Math.round(f.h*.75)}px;top:-${Math.round(f.h*.62)}px}
+.bahnen2{width:${Math.round(f.h*1.2)}px;height:${Math.round(f.h*1.2)}px;left:-${Math.round(f.h*.7)}px;bottom:-${Math.round(f.h*.8)}px}` : ''}
+${f.schmal ? `.match{right:-22px;top:22px;max-width:calc(100% + 10px);padding:12px 16px 12px 14px;gap:11px}
+.karte{left:auto;right:-22px;bottom:26px;max-width:calc(100% + 10px);padding:12px 16px 12px 12px;gap:12px}
+.k-icon{width:46px;height:46px;border-radius:12px}.k-icon svg{width:23px;height:23px}
+.kacheln{gap:12px}.kachel{padding:12px 12px;gap:11px;border-radius:14px}.kachel .k-icon{width:42px;height:42px}.kachel .k-icon svg{width:21px;height:21px}
+.cta{padding:20px 28px;border-radius:16px}.fuss{gap:18px}.liste li{padding:8px 16px;gap:12px}` : ''}
 </style></head><body>
 ${BAHNEN}
-<div class="frame">${LOGO(f.logoH)}
-<div class="foto-wrap"><div class="foto"></div><div class="match"><span class="punkt"></span><span><small>${m.match[0]}</small>${m.match[1]}</span></div>${karte}</div>
-<div class="text"><div class="eyebrow">${m.eyebrow}</div><h1>${m.head}</h1>${sub}${kacheln}${liste}${fakten}</div>
-<div class="fuss"><div class="cta">${m.cta}${svg('pfeil')}</div><div class="notiz">${HAKEN_KREIS}${m.notiz}</div></div>
-</div>
+${(() => {
+  const FOTO = `<div class="foto-wrap"><div class="foto"></div><div class="match"><span class="punkt"></span><span><small>${m.match[0]}</small>${m.match[1]}</span></div>${karte}</div>`;
+  const TEXT = `<div class="text"><div class="eyebrow">${(f.schmal && m.eyebrowSchmal) || m.eyebrow}</div><h1>${(f.schmal && m.headSchmal) || m.head}</h1>${sub}${kacheln}${liste}${fakten}</div>`;
+  const FUSS = `<div class="fuss"><div class="cta">${m.cta}${svg('pfeil')}</div><div class="notiz">${HAKEN_KREIS}${m.notiz}</div></div>`;
+  return f.quer
+    ? `<div class="frame quer"><div class="spalte">${LOGO(f.logoH)}<div class="gruppe">${TEXT}${FUSS}</div></div>${FOTO}</div>`
+    : `<div class="frame">${LOGO(f.logoH)}${FOTO}${TEXT}${FUSS}</div>`;
+})()}
 </body></html>`;
 }
 
@@ -316,7 +340,24 @@ for (const j of JOBS) {
   await page.evaluate(() => Promise.all([...document.images].map(i => i.decode().catch(() => {}))));
   await page.waitForTimeout(150);
 
-  if (j.creative) {
+  if (j.creative && FORMATE[j.fk].quer) {
+    const r = await page.evaluate(() => {
+      const sp = document.querySelector('.spalte').getBoundingClientRect(), fr = document.querySelector('.frame').getBoundingClientRect();
+      const t = document.querySelector('.text').getBoundingClientRect(), fu = document.querySelector('.fuss').getBoundingClientRect();
+      const logo = document.querySelector('.logo-plate').getBoundingClientRect(), img = document.querySelector('.logo-plate img');
+      const breit = [...document.querySelectorAll('.text *, .fuss *')].filter(e => !e.closest('svg')).some(e => e.getBoundingClientRect().right > sp.right + 1);
+      const ueber = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+      const karten = [...document.querySelectorAll('.match, .karte')].some(e => { const b = e.getBoundingClientRect();
+        return b.left < 0 || b.right > innerWidth || b.top < 0 || b.bottom > innerHeight || ueber(b, t) || ueber(b, fu) || ueber(b, logo); });
+      const fw = document.querySelector('.foto-wrap').getBoundingClientRect();
+      return { ueberlauf: Math.round(Math.max(fu.bottom - fr.bottom, t.top < logo.bottom ? 1 : 0)), luecke: Math.round(t.top - logo.bottom), breit, karten,
+               font: document.fonts.check('800 20px "Plus Jakarta Sans"'), logoOk: img.complete && img.naturalWidth === 484, foto: Math.round(fw.width) + '×' + Math.round(fw.height) };
+    });
+    if (r.ueberlauf > 0 || r.luecke < 20 || r.breit || r.karten || !r.font || !r.logoOk) {
+      console.error(`✗ ${j.name}: Überlauf ${r.ueberlauf}px · Abstand Logo→Text ${r.luecke}px · zu breit ${r.breit} · Karte stört ${r.karten} · Schrift ${r.font} · Logo ${r.logoOk}`); fehler++;
+    }
+    console.log(`✓ ${j.name}  (${j.w}×${j.h})  Foto ${r.foto} px · Abstand Logo→Text ${r.luecke} px`);
+  } else if (j.creative) {
     /* Foto füllt den freien Platz: wenig Text = großes Foto. */
     await page.evaluate(({ ziel, min, max }) => {
       const wrap = document.querySelector('.foto-wrap'), fb = document.querySelector('.frame').getBoundingClientRect();

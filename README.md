@@ -221,7 +221,7 @@ und ausschließlich Fotos von feichtlbauer.de (`bilder/website/`). Kein
 Kompass-Logo. Die Schrift liegt als woff2 in `creatives/fonts/` (SIL OFL),
 damit offline identisch gerendert wird.
 
-**Benefits im Vordergrund** – je Stelle drei Motive × zwei Formate:
+**Benefits im Vordergrund** – je Stelle drei Motive × vier Formate (24 Creatives):
 
 | Motiv | Ansatz | Headline (CNC-Dreher / Logistik & Versand) |
 |-------|--------|---------------------------------------------|
@@ -229,8 +229,14 @@ damit offline identisch gerendert wird.
 | `stelle` | Berufsbild direkt, Benefits in Karte + Fakten | „CNC-Dreher (m/w/d) ohne Wechselschicht.“ / „Logistik & Versand (m/w/d) mit Gleitzeit & 30 Tagen Urlaub.“ |
 | `check` | Problem → Lösung, Benefit-Liste, Zielgruppe im Eyebrow als Filter | „Wechselschicht satt? Hier gibt's nur eine Schicht.“ / „Nur Büro? Nur Lager? Bei uns beides – mit Gleitzeit.“ |
 
-Formate: `4x5` (1080 × 1350) und `9x16` (1080 × 1920; oben 250 px / unten
-330 px für Stories/Reels frei). Dateinamen: `<stelle>-<motiv>-<format>.png`.
+| Format | Größe | Einsatz | Layout |
+|--------|-------|---------|--------|
+| `9x16` | 1080 × 1920 | Story / Reels | übereinander; oben 250 px und unten 330 px frei (Story-Einblendungen) |
+| `4x5` | 1080 × 1350 | Post (Feed, hochkant) | übereinander |
+| `1x1` | 1080 × 1080 | Post (quadratisch) | Text links, Foto als Hochkant-Streifen rechts |
+| `quer` | 1920 × 1005 (1,91 : 1) | Querformat (Feed, Link-Anzeigen, Audience Network) | Text links, Foto rechts |
+
+Dateinamen: `<stelle>-<motiv>-<format>.png`, z. B. `cnc-dreher-benefits-quer.png`.
 
 | Motiv | Foto CNC-Dreher | Foto Logistik & Versand |
 |-------|-----------------|-------------------------|
