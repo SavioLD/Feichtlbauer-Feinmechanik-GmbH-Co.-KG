@@ -214,41 +214,49 @@ node creatives/build.mjs --check   # zusätzlich Safe-Zone-Vorschau in creatives
 ```
 
 **Stil:** Design von **Fachkräfte Kompass** (Nachtblau `#0F1B2D`, Blau
-`#2B59C3`, Hellblau `#7FA2F0`, Plus Jakarta Sans, Bahn-Kreise, Foto mit
-versetzter Kontur, schwebende Karten, Eyebrow-Pill, Haken-Fakten) –
-**Inhalt von Feichtlbauer**: Original-Logo (unverändert, auf weißer Plakette)
-und ausschließlich Fotos von feichtlbauer.de (`bilder/website/`). Kein
-Kompass-Logo. Die Schrift liegt als woff2 in `creatives/fonts/` (SIL OFL),
-damit offline identisch gerendert wird.
+`#2B59C3`, Hellblau `#7FA2F0`, Plus Jakarta Sans, Bahn-Kreise im Hintergrund,
+Eyebrow-Pill, Haken-Liste, CTA-Button), Fotos ausschließlich von
+feichtlbauer.de (`bilder/website/`). **Keine Logos** – weder Feichtlbauer
+noch Kompass – und keine Fotos mit sichtbaren Fremdlogos (beim Hallenfoto
+wird ein Ausschnitt ohne Maschinen-Markenlogo verwendet:
+`PXL_20231209_125445213-ausschnitt.jpg`). Bewusst reduziert: großes Foto,
+Stelle, Benefit-Headline, drei Benefits, CTA – keine schwebenden Karten,
+kein Fließtext. Die Schrift liegt als woff2 in `creatives/fonts/` (SIL OFL).
 
 **Benefits im Vordergrund** – je Stelle drei Motive × vier Formate (24 Creatives):
 
-| Motiv | Ansatz | Headline (CNC-Dreher / Logistik & Versand) |
-|-------|--------|---------------------------------------------|
-| `benefits` | Benefit voran + Benefit-Raster (Urlaubs- & Weihnachtsgeld, Familienbetrieb seit 1972, helle Arbeitsplätze, Team & Events) | „30 Tage Urlaub. Gleitzeit statt Wechselschicht.“ / „30 Tage Urlaub. Und Gleitzeit obendrauf.“ |
-| `stelle` | Berufsbild direkt, Benefits in Karte + Fakten | „CNC-Dreher (m/w/d) ohne Wechselschicht.“ / „Logistik & Versand (m/w/d) mit Gleitzeit & 30 Tagen Urlaub.“ |
-| `check` | Problem → Lösung, Benefit-Liste, Zielgruppe im Eyebrow als Filter | „Wechselschicht satt? Hier gibt's nur eine Schicht.“ / „Nur Büro? Nur Lager? Bei uns beides – mit Gleitzeit.“ |
+| Motiv | Ansatz | CNC-Dreher | Logistik & Versand |
+|-------|--------|------------|--------------------|
+| `benefits` | Benefit voran | „30 Tage Urlaub. Gleitzeit statt Wechselschicht.“ | „30 Tage Urlaub. Und Gleitzeit obendrauf.“ |
+| `stelle` | Berufsbild direkt | „CNC-Dreher (m/w/d) ohne Wechselschicht.“ | „Logistik & Versand mit Gleitzeit.“ |
+| `check` | Problem → Lösung | „Wechselschicht satt? Hier gibt's nur eine Schicht.“ | „Nur Büro? Nur Lager? Bei uns beides.“ |
+
+Darunter jeweils drei Benefits als Haken-Liste (30 Tage Urlaub, Gleitzeit,
+Urlaubs- & Weihnachtsgeld, Familienbetrieb seit 1972, helle Arbeitsplätze,
+Einschichtbetrieb – je nach Motiv) und der CTA „In 60 Sek. bewerben“.
 
 | Format | Größe | Einsatz | Layout |
 |--------|-------|---------|--------|
 | `9x16` | 1080 × 1920 | Story / Reels | übereinander; oben 250 px und unten 330 px frei (Story-Einblendungen) |
 | `4x5` | 1080 × 1350 | Post (Feed, hochkant) | übereinander |
 | `1x1` | 1080 × 1080 | Post (quadratisch) | Text links, Foto als Hochkant-Streifen rechts |
-| `quer` | 1920 × 1005 (1,91 : 1) | Querformat (Feed, Link-Anzeigen, Audience Network) | Text links, Foto rechts |
+| `quer` | 1920 × 1005 (1,91 : 1) | Querformat (Feed, Link-Anzeigen) | Text links, Foto rechts |
 
 Dateinamen: `<stelle>-<motiv>-<format>.png`, z. B. `cnc-dreher-benefits-quer.png`.
 
 | Motiv | Foto CNC-Dreher | Foto Logistik & Versand |
 |-------|-----------------|-------------------------|
-| `benefits` | helle Fertigung mit Fenster (`PXL_20231209_125445213.jpg`) | Firmengebäude im Chiemgau (`DJI_0525…jpg`) |
+| `benefits` | helle Fertigung mit Fenster (Ausschnitt ohne Markenlogo) | Firmengebäude im Chiemgau (`DJI_0525…jpg`) |
 | `stelle` | Messing-Drehteil (`drehen.jpg`) | Bauteile (`Baugruppe.jpg`) |
-| `check` | Mitarbeiter im Feichtlbauer-Shirt (`DSC02206…jpg`) | Materiallager (`Drehen-2.jpg`) |
+| `check` | gefrästes/gedrehtes Bauteil (`Teil.jpg`) | Materiallager (`Drehen-2.jpg`) |
 
-Das Skript prüft jede Datei automatisch (kein Text-Überlauf, Abstand zum
-CTA, keine Karte ragt aus dem Bild, Schrift und Logo geladen) und bricht
-sonst ab.
+Das Skript prüft jede Datei automatisch und bricht sonst ab: kein
+Text-Überlauf, nichts breiter als die Textspalte, kein Logo/Bild-Element,
+jeder Benefit einzeilig, CTA einzeilig, kein Wort allein in einer
+Headline-Zeile (sonst wird die Headline automatisch um bis zu 20 %
+verkleinert), Mindesthöhe des Fotos.
 
-**Facebook-Seite** (gleicher Auftritt, gleiche Farben und Schrift):
+**Facebook-Seite** (gleiche Farben und Schrift; hier mit Original-Logo, wie für Profil- und Titelbild der Firmenseite vorgesehen):
 
 | Datei | Format | Hinweis |
 |-------|--------|---------|
