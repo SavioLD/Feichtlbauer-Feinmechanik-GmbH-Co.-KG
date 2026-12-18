@@ -196,7 +196,7 @@ kein Feld-Schema aus.
 | Datei | Quelle | verwendet für |
 |-------|--------|---------------|
 | `feichtlbauer-logo.png` (484 × 91) | feichtlbauer.de, größte verfügbare Version | Topbar, Hero, Footer |
-| `hero.jpg` | `website/PXL_20231209_125445213.jpg` (helle Fertigung mit Blick ins Grüne) | Hero allgemein |
+| `hero.jpg` | `website/PXL_20231209_125445213.jpg` (helle Fertigung mit großem Fenster zur Landschaft) | Hero allgemein |
 | `hero-cnc-dreher.jpg` | `website/drehen.jpg` (Messing-Drehteil in der Maschine) | Hero bei `?stelle=cnc-dreher` |
 | `hero-logistik.jpg` | `website/Baugruppe.jpg` (Bauteile / Kleinteile) | Hero bei `?stelle=logistik-versand` |
 
